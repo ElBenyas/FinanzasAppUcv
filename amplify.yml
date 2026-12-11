@@ -6,6 +6,8 @@ frontend:
         - npm install
     build:
       commands:
+        - echo "Verificando variables de Supabase..."
+        - node -e "for (const k of ['VITE_SUPABASE_URL','VITE_SUPABASE_PUBLISHABLE_KEY']) console.log(k + ': ' + (process.env[k] ? 'CONFIGURADA' : 'NO ENCONTRADA'))"
         - npm run build
   artifacts:
     baseDirectory: dist
