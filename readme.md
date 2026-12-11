@@ -23,7 +23,7 @@ npm run dev
 
 ## Built with
 
-- TanStack Start
+- Vite + TanStack Router (SPA)
 - TypeScript
 - React
 - Tailwind CSS
