@@ -7,7 +7,7 @@ import hero from "@/assets/hero-alcancia.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Alcancía — Finanzas personales para universitarios" },
+      { title: "Alcancía UCV — Finanzas personales para universitarios" },
       {
         name: "description",
         content: "Registra tus gastos por categoría, ahorra para tus metas y recibe recordatorios de pago. Gratis para estudiantes.",
