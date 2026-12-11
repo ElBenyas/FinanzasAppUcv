@@ -53,7 +53,7 @@ function AuthPage() {
           email,
           password,
           options: {
-            emailRedirectTo: window.location.origin + "/dashboard",
+            emailRedirectTo: window.location.origin + "/",
             data: { display_name: name.trim() || undefined },
           },
         });
@@ -85,7 +85,7 @@ function AuthPage() {
     // Supabase redirige a Google y, al volver, onAuthStateChange (useEffect) lleva a /dashboard.
     const { error } = await supabase.auth.signInWithOAuth({
       provider: "google",
-      options: { redirectTo: window.location.origin + "/dashboard" },
+      options: { redirectTo: window.location.origin + "/" },
     });
     if (error) toast.error("No se pudo iniciar sesión con Google");
   }
