@@ -113,12 +113,12 @@ function AppSidebar() {
 function MobileTopBar() {
   const { toggleSidebar } = useSidebar();
   return (
-    <header className="sticky top-0 z-20 flex items-center justify-between border-b border-border bg-background/85 px-4 py-3 backdrop-blur md:hidden">
-      <Logo />
+    <header className="sticky top-0 z-20 flex items-center justify-between border-b border-border bg-background/85 px-4 py-3 backdrop-blur md:justify-start md:px-8">
+      <Logo className="md:hidden" />
       <button
         onClick={toggleSidebar}
-        aria-label="Abrir menú"
-        className="grid size-10 place-items-center rounded-xl border border-border bg-card text-foreground shadow-soft"
+        aria-label="Mostrar u ocultar menú"
+        className="grid size-10 md:order-first place-items-center rounded-xl border border-border bg-card text-foreground shadow-soft"
       >
         <Menu className="size-5" />
       </button>
